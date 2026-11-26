@@ -12,7 +12,10 @@ shared_scripts {
 }
 
 client_scripts { 'client/client.lua' }
-server_scripts { 'server/server.lua' }
+server_scripts { 
+    'server/server.lua',
+    'server/versionchecker.lua',
+}
 
 ui_page 'html/index.html'
 
